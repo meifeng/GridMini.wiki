@@ -9,7 +9,8 @@
 ::git clone https://github.com/meifeng/GridMini
 ::cd GridMini
 ::git checkout clang-omp
-* Compiling OpenMP offload with Clang
+* Compiling Benchmark_REAL using OpenMP offload with Clang
 ::make
-* Running the SU(3) benchmark
+* Running the benchmark
 ::salloc -A <your NERSC project account> -C gpu -N 1 --gres=gpu:1 -t 1:00:00
+::srun ./benchmarks/Benchmark_REAL.x
