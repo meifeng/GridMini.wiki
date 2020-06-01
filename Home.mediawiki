@@ -1,0 +1,10 @@
+==Compiling and Running on Cori GPU==
+* Login to cori.nersc.gov
+* Modules that need to be loaded
+::module load gcc/7.3.0
+::module load cuda/10.1.243
+::module load llvm/11.0.0-git_20200409
+::module load esslurm
+* Check out the code
+::git clone https://github.com/meifeng/GridMini
+::git checkout clang-omp
