@@ -13,4 +13,4 @@
 ::make
 * Running the benchmark
 ::salloc -A <your NERSC project account> -C gpu -N 1 --gres=gpu:1 -t 1:00:00
-::srun ./benchmarks/Benchmark_REAL.x
+::srun ./Benchmark_REAL.x
